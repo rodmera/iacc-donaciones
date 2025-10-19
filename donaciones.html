@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donaciones - Proyecto IACC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="donaciones.html">Donar</a>
+    </nav>
+    <main>
+        <h1>Realiza tu donación</h1>
+        <form id="form-donacion">
+            <div class="form-group">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="monto">Monto (USD):</label>
+                <input type="number" id="monto" min="1" required>
+            </div>
+            <button type="submit">Donar Ahora</button>
+        </form>
+        <div id="mensaje-confirmacion" class="oculto"></div>
+    </main>
+    <script src="donaciones.js"></script>
+</body>
+</html>
